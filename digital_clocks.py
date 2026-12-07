@@ -29,8 +29,7 @@ class DigitalClock(QWidget):
         self.setStyleSheet("background-color: black;")
 
         font_path = (
-            Path(__file__).resolve().parents[3]
-            / "Web_development" # repository name, must much the dir of project
+            Path(__file__).resolve().parent
             / "assets"
             / "fonts"
             / "ds_digital"
