@@ -1,5 +1,4 @@
-import random
-
+import random_ints
 from faker import Faker
 
 fake = Faker()
@@ -38,9 +37,9 @@ species = [
 data = []
 for _ in range(100):
     name = fake.name()
-    occupation = random.choice(occupations)
-    specie = random.choice(species)
-    age = random.randint(18, 100)
+    occupation = random_ints.choice(occupations)
+    specie = random_ints.choice(species)
+    age = random_ints.randint(18, 100)
     data.append(f"{name}\t{occupation}\t{specie}\t{age}")
 
 

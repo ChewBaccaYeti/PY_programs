@@ -1,6 +1,7 @@
-import psutil
 from functools import wraps
 from time import perf_counter
+
+import psutil
 
 
 def timer(func):
@@ -13,6 +14,7 @@ def timer(func):
             print(f"Execution time: {perf_counter() - start:.4f} seconds")
 
     return wrapper
+
 
 memory = psutil.virtual_memory()
 
