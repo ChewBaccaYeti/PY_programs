@@ -14,6 +14,7 @@ dependencies = [
     "art>=6.5",
     "psutil>=5.9",
     "pygame-ce>=2.5.8",
+    "pywifi>=1.1.12",
     "speedtest-cli>=2.1.3",
 ]
 
