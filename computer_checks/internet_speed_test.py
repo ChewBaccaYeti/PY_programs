@@ -1,7 +1,7 @@
 import speedtest as st
 
 
-def Speed_Test():
+def speed_test():
     test = st.Speedtest()
 
     down_speed = test.download()
@@ -20,4 +20,5 @@ def Speed_Test():
         print(result, file=f)
 
 
-Speed_Test()
+if __name__ == "__main__":
+    speed_test()
