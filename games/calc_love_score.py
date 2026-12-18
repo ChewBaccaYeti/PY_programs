@@ -12,11 +12,9 @@ def calculate_love_score(name1, name2):
     name2 = name2.upper()
 
     true_w = "TRUE"
-    true_counter = 0
     true_total = 0
 
     love_w = "LOVE"
-    love_counter = 0
     love_total = 0
 
     for c in true_w:

@@ -38,7 +38,7 @@ def guess_number():
         turns = check_answer(usr_guess, act_answer, turns)
         if turns == 0:
             print("You are out of lives. You lose.")
-            return 
+            return
         elif usr_guess != act_answer:
             print("Guess again.")
 
