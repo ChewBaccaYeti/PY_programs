@@ -30,6 +30,7 @@ class DigitalClock(QWidget):
 
         font_path = (
             Path(__file__).resolve().parent
+            / ".."
             / "assets"
             / "fonts"
             / "ds_digital"
